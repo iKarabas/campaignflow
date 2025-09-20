@@ -194,14 +194,6 @@ The pipeline outputs aggregated data to `daily_spend_summary` table, enabling st
 
 
 
-# Marketing Data Pipeline
-
-## Overview
-
-Data pipeline that processes Google Ads campaign data and delivers daily marketing spend insights broken down by country, brand, and channel.
-
----
-
 # Marketing Data Pipeline Design
 
 *Note: This section addresses the design question from the case study - how to build a reliable and scalable pipeline for marketing data in a production environment.*
