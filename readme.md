@@ -1,5 +1,6 @@
-# CampaignFlow - Marketing Data Pipeline
 
+# CampaignFlow - Marketing Data Pipeline
+![Architecture Diagram](diagram.png)
 A production-ready marketing data pipeline that processes Google Ads campaign data, converts spending to EUR, and delivers daily insights by country, brand, and channel. Built with Apache Airflow, PostgreSQL, and comprehensive monitoring.
 
 ## How It Works
