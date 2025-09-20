@@ -1,0 +1,8 @@
+ACCOUNT_ID,CURRENCY,CHANNEL_TYPE,AD_PLATFORM,BRAND,CAMPAIGN_OBJECTIVE,DOMAIN,LANGUAGE
+9090909090,EUR,mixed,Bing,Archived,,com,en
+123456789,EUR,Google App Ads,Google,FlixBus,install,app,All
+81818181818,EUR,nonbrand,Google,FlixBus,,us_es,es
+111111111,BRL,nonbrand,Google,FlixBus,,br,pt
+ABCDEFGHJ,EUR,mixed,Google,FlixTrain,,de,de
+DFGHJKLKM1,EUR,nonbrand,Google,FlixBus,,hu,hu
+999999999,BRL,youtube,YouTube,FlixBus,,br,pt

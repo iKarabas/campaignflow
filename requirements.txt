@@ -1,0 +1,7 @@
+apache-airflow[postgres]==2.10.2
+google==3.0.0
+pyarrow==16.1.0
+pycountry==24.6.1
+pymongo==4.8.0
+python-dotenv==1.0.1
+requests==2.32.3

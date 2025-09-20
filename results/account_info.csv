@@ -1,0 +1,8 @@
+account_id,currency,channel_type,ad_platform,brand,campaign_objective,domain,language,created_at
+9090909090,EUR,mixed,Bing,Archived,NaN,com,en,2025-09-20 11:50:11.851464
+123456789,EUR,Google App Ads,Google,FlixBus,install,app,All,2025-09-20 11:50:11.851464
+81818181818,EUR,nonbrand,Google,FlixBus,NaN,us_es,es,2025-09-20 11:50:11.851464
+111111111,BRL,nonbrand,Google,FlixBus,NaN,br,pt,2025-09-20 11:50:11.851464
+ABCDEFGHJ,EUR,mixed,Google,FlixTrain,NaN,de,de,2025-09-20 11:50:11.851464
+DFGHJKLKM1,EUR,nonbrand,Google,FlixBus,NaN,hu,hu,2025-09-20 11:50:11.851464
+999999999,BRL,youtube,YouTube,FlixBus,NaN,br,pt,2025-09-20 11:50:11.851464

@@ -1,0 +1,770 @@
+{
+  "annotations": {
+    "list": [
+      {
+        "$$hashKey": "object:1058",
+        "builtIn": 1,
+        "datasource": {
+          "type": "datasource",
+          "uid": "grafana"
+        },
+        "enable": true,
+        "hide": true,
+        "iconColor": "rgba(0, 211, 255, 1)",
+        "name": "Annotations & Alerts",
+        "target": {
+          "limit": 100,
+          "matchAny": false,
+          "tags": [],
+          "type": "dashboard"
+        },
+        "type": "dashboard"
+      }
+    ]
+  },
+  "editable": true,
+  "fiscalYearStartMonth": 0,
+  "graphTooltip": 1,
+  "id": 2,
+  "links": [
+    {
+      "asDropdown": true,
+      "icon": "external link",
+      "includeVars": false,
+      "keepTime": false,
+      "tags": [],
+      "targetBlank": false,
+      "title": "OTHER DASHBOARDS",
+      "tooltip": "",
+      "type": "dashboards",
+      "url": ""
+    }
+  ],
+  "panels": [
+    {
+      "collapsed": false,
+      "gridPos": {
+        "h": 1,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "id": 393,
+      "panels": [],
+      "title": "Basic Trend Analysis",
+      "type": "row"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "${datasource}"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "axisBorderShow": false,
+            "axisCenteredZero": false,
+            "axisColorMode": "text",
+            "axisLabel": "",
+            "axisPlacement": "auto",
+            "barAlignment": 0,
+            "barWidthFactor": 0.6,
+            "drawStyle": "line",
+            "fillOpacity": 0,
+            "gradientMode": "none",
+            "hideFrom": {
+              "legend": false,
+              "tooltip": false,
+              "viz": false
+            },
+            "insertNulls": false,
+            "lineInterpolation": "linear",
+            "lineWidth": 1,
+            "pointSize": 5,
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "showPoints": "auto",
+            "spanNulls": false,
+            "stacking": {
+              "group": "A",
+              "mode": "none"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          },
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "gridPos": {
+        "h": 7,
+        "w": 17,
+        "x": 0,
+        "y": 1
+      },
+      "id": 389,
+      "options": {
+        "legend": {
+          "calcs": [],
+          "displayMode": "list",
+          "placement": "right",
+          "showLegend": true
+        },
+        "tooltip": {
+          "hideZeros": false,
+          "mode": "single",
+          "sort": "none"
+        }
+      },
+      "pluginVersion": "12.1.1",
+      "targets": [
+        {
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "${datasource}"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT \r\n  report_date as time,\r\n  SUM(CASE WHEN account_country = 'albania' THEN spend_eur ELSE 0 END) as \"Albania\",\r\n  SUM(CASE WHEN account_country = 'algeria' THEN spend_eur ELSE 0 END) as \"Algeria\",\r\n  SUM(CASE WHEN account_country = 'argentina' THEN spend_eur ELSE 0 END) as \"Argentina\",\r\n  SUM(CASE WHEN account_country = 'australia' THEN spend_eur ELSE 0 END) as \"Australia\",\r\n  SUM(CASE WHEN account_country = 'austria' THEN spend_eur ELSE 0 END) as \"Austria\",\r\n  SUM(CASE WHEN account_country = 'belgium' THEN spend_eur ELSE 0 END) as \"Belgium\",\r\n  SUM(CASE WHEN account_country = 'bolivia' THEN spend_eur ELSE 0 END) as \"Bolivia\",\r\n  SUM(CASE WHEN account_country = 'bosnia and herzegovina' THEN spend_eur ELSE 0 END) as \"Bosnia and Herzegovina\",\r\n  SUM(CASE WHEN account_country = 'brazil' THEN spend_eur ELSE 0 END) as \"Brazil\",\r\n  SUM(CASE WHEN account_country = 'bulgaria' THEN spend_eur ELSE 0 END) as \"Bulgaria\",\r\n  SUM(CASE WHEN account_country = 'canada' THEN spend_eur ELSE 0 END) as \"Canada\",\r\n  SUM(CASE WHEN account_country = 'chile' THEN spend_eur ELSE 0 END) as \"Chile\",\r\n  SUM(CASE WHEN account_country = 'china' THEN spend_eur ELSE 0 END) as \"China\",\r\n  SUM(CASE WHEN account_country = 'colombia' THEN spend_eur ELSE 0 END) as \"Colombia\",\r\n  SUM(CASE WHEN account_country = 'croatia' THEN spend_eur ELSE 0 END) as \"Croatia\",\r\n  SUM(CASE WHEN account_country = 'czechia' THEN spend_eur ELSE 0 END) as \"Czechia\",\r\n  SUM(CASE WHEN account_country = 'denmark' THEN spend_eur ELSE 0 END) as \"Denmark\",\r\n  SUM(CASE WHEN account_country = 'ecuador' THEN spend_eur ELSE 0 END) as \"Ecuador\",\r\n  SUM(CASE WHEN account_country = 'egypt' THEN spend_eur ELSE 0 END) as \"Egypt\",\r\n  SUM(CASE WHEN account_country = 'estonia' THEN spend_eur ELSE 0 END) as \"Estonia\",\r\n  SUM(CASE WHEN account_country = 'finland' THEN spend_eur ELSE 0 END) as \"Finland\",\r\n  SUM(CASE WHEN account_country = 'france' THEN spend_eur ELSE 0 END) as \"France\",\r\n  SUM(CASE WHEN account_country = 'georgia' THEN spend_eur ELSE 0 END) as \"Georgia\",\r\n  SUM(CASE WHEN account_country = 'germany' THEN spend_eur ELSE 0 END) as \"Germany\",\r\n  SUM(CASE WHEN account_country = 'greece' THEN spend_eur ELSE 0 END) as \"Greece\",\r\n  SUM(CASE WHEN account_country = 'guatemala' THEN spend_eur ELSE 0 END) as \"Guatemala\",\r\n  SUM(CASE WHEN account_country = 'honduras' THEN spend_eur ELSE 0 END) as \"Honduras\",\r\n  SUM(CASE WHEN account_country = 'hungary' THEN spend_eur ELSE 0 END) as \"Hungary\",\r\n  SUM(CASE WHEN account_country = 'united states' THEN spend_eur ELSE 0 END) as \"United States\",\r\n  SUM(CASE WHEN account_country = 'united kingdom' THEN spend_eur ELSE 0 END) as \"United Kingdom\",\r\n  SUM(CASE WHEN account_country = 'international' THEN spend_eur ELSE 0 END) as \"International\",\r\n  SUM(CASE WHEN account_country NOT IN (\r\n    'albania', 'algeria', 'argentina', 'australia', 'austria', 'belgium', 'bolivia', \r\n    'bosnia and herzegovina', 'brazil', 'bulgaria', 'canada', 'chile', 'china', \r\n    'colombia', 'croatia', 'czechia', 'denmark', 'ecuador', 'egypt', 'estonia', \r\n    'finland', 'france', 'georgia', 'germany', 'greece', 'guatemala', 'honduras', \r\n    'hungary', 'united states', 'united kingdom', 'international'\r\n  ) THEN spend_eur ELSE 0 END) as \"Other\"\r\nFROM marketing.daily_spend_summary \r\nWHERE $__timeFilter(report_date)\r\nGROUP BY report_date\r\nORDER BY report_date",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Marketing Spend Trends by Country",
+      "type": "timeseries"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "${datasource}"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "hideFrom": {
+              "legend": false,
+              "tooltip": false,
+              "viz": false
+            }
+          },
+          "mappings": []
+        },
+        "overrides": []
+      },
+      "gridPos": {
+        "h": 7,
+        "w": 7,
+        "x": 17,
+        "y": 1
+      },
+      "id": 395,
+      "options": {
+        "displayLabels": [
+          "percent"
+        ],
+        "legend": {
+          "calcs": [],
+          "displayMode": "hidden",
+          "placement": "right",
+          "showLegend": false,
+          "values": []
+        },
+        "pieType": "pie",
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": true
+        },
+        "tooltip": {
+          "hideZeros": false,
+          "mode": "single",
+          "sort": "none"
+        }
+      },
+      "pluginVersion": "12.1.1",
+      "targets": [
+        {
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "${datasource}"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT \r\n  account_country,\r\n  SUM(spend_eur) as \"Spend (EUR)\"\r\nFROM marketing.daily_spend_summary \r\nWHERE report_date >= CURRENT_DATE - INTERVAL '365 days'\r\nGROUP BY account_country\r\nORDER BY \"Spend (EUR)\" DESC",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Marketing Spend by Account Country (Last Year)",
+      "type": "piechart"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "${datasource}"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "axisBorderShow": false,
+            "axisCenteredZero": false,
+            "axisColorMode": "text",
+            "axisLabel": "",
+            "axisPlacement": "auto",
+            "barAlignment": 0,
+            "barWidthFactor": 0.6,
+            "drawStyle": "line",
+            "fillOpacity": 25,
+            "gradientMode": "none",
+            "hideFrom": {
+              "legend": false,
+              "tooltip": false,
+              "viz": false
+            },
+            "insertNulls": false,
+            "lineInterpolation": "linear",
+            "lineWidth": 1,
+            "pointSize": 5,
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "showPoints": "auto",
+            "spanNulls": false,
+            "stacking": {
+              "group": "A",
+              "mode": "normal"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          },
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "gridPos": {
+        "h": 7,
+        "w": 12,
+        "x": 0,
+        "y": 8
+      },
+      "id": 390,
+      "options": {
+        "legend": {
+          "calcs": [],
+          "displayMode": "hidden",
+          "placement": "right",
+          "showLegend": false
+        },
+        "tooltip": {
+          "hideZeros": false,
+          "mode": "single",
+          "sort": "none"
+        }
+      },
+      "pluginVersion": "12.1.1",
+      "targets": [
+        {
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "${datasource}"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT \r\n  report_date as time,\r\n  SUM(CASE WHEN channel_type = 'mixed' THEN spend_eur ELSE 0 END) as \"Mixed\",\r\n  SUM(CASE WHEN channel_type = 'nonbrand' THEN spend_eur ELSE 0 END) as \"Non-Brand\"\r\nFROM marketing.daily_spend_summary \r\nWHERE $__timeFilter(report_date)\r\nGROUP BY report_date\r\nORDER BY report_date",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Marketing Spend by Channel Type",
+      "type": "timeseries"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "${datasource}"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "axisBorderShow": false,
+            "axisCenteredZero": false,
+            "axisColorMode": "text",
+            "axisLabel": "",
+            "axisPlacement": "auto",
+            "barAlignment": 0,
+            "barWidthFactor": 0.6,
+            "drawStyle": "line",
+            "fillOpacity": 0,
+            "gradientMode": "none",
+            "hideFrom": {
+              "legend": false,
+              "tooltip": false,
+              "viz": false
+            },
+            "insertNulls": false,
+            "lineInterpolation": "linear",
+            "lineWidth": 1,
+            "pointSize": 5,
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "showPoints": "auto",
+            "spanNulls": false,
+            "stacking": {
+              "group": "A",
+              "mode": "none"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          },
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "gridPos": {
+        "h": 7,
+        "w": 12,
+        "x": 12,
+        "y": 8
+      },
+      "id": 391,
+      "options": {
+        "legend": {
+          "calcs": [],
+          "displayMode": "list",
+          "placement": "bottom",
+          "showLegend": true
+        },
+        "tooltip": {
+          "hideZeros": false,
+          "mode": "single",
+          "sort": "none"
+        }
+      },
+      "pluginVersion": "12.1.1",
+      "targets": [
+        {
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "${datasource}"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT \r\n  report_date as time,\r\n  SUM(CASE WHEN brand = 'FlixTrain' THEN spend_eur ELSE 0 END) as \"FlixTrain\",\r\n  SUM(CASE WHEN brand = 'FlixBus' THEN spend_eur ELSE 0 END) as \"FlixBus\"\r\nFROM marketing.daily_spend_summary \r\nWHERE $__timeFilter(report_date)\r\nGROUP BY report_date\r\nORDER BY report_date",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Brand Budget Allocation",
+      "type": "timeseries"
+    },
+    {
+      "collapsed": false,
+      "gridPos": {
+        "h": 1,
+        "w": 24,
+        "x": 0,
+        "y": 15
+      },
+      "id": 394,
+      "panels": [],
+      "title": "Detailed Analysis' Panels",
+      "type": "row"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "${datasource}"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "auto",
+            "cellOptions": {
+              "type": "auto"
+            },
+            "inspect": false
+          },
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "gridPos": {
+        "h": 12,
+        "w": 11,
+        "x": 0,
+        "y": 16
+      },
+      "id": 392,
+      "options": {
+        "cellHeight": "sm",
+        "footer": {
+          "countRows": false,
+          "fields": "",
+          "reducer": [
+            "sum"
+          ],
+          "show": false
+        },
+        "showHeader": true
+      },
+      "pluginVersion": "12.1.1",
+      "targets": [
+        {
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "${datasource}"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT \r\n  account_country,\r\n  brand,\r\n  SUM(spend_eur) as \"Spend (EUR)\",\r\n  ROUND((SUM(spend_eur) / SUM(SUM(spend_eur)) OVER (PARTITION BY account_country)) * 100, 1) as \"Brand Share %\"\r\nFROM marketing.daily_spend_summary \r\nWHERE $__timeFilter(report_date)\r\nGROUP BY account_country, brand\r\nHAVING SUM(spend_eur) > 0\r\nORDER BY account_country, \"Spend (EUR)\" DESC",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Brand Market Share by Account Country ",
+      "type": "table"
+    },
+    {
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "${datasource}"
+      },
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "thresholds"
+          },
+          "custom": {
+            "align": "auto",
+            "cellOptions": {
+              "type": "auto"
+            },
+            "inspect": false
+          },
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": 0
+              },
+              {
+                "color": "red",
+                "value": 80
+              }
+            ]
+          }
+        },
+        "overrides": []
+      },
+      "gridPos": {
+        "h": 12,
+        "w": 13,
+        "x": 11,
+        "y": 16
+      },
+      "id": 388,
+      "options": {
+        "cellHeight": "sm",
+        "footer": {
+          "countRows": false,
+          "fields": "",
+          "reducer": [
+            "sum"
+          ],
+          "show": false
+        },
+        "showHeader": true
+      },
+      "pluginVersion": "12.1.1",
+      "targets": [
+        {
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "${datasource}"
+          },
+          "editorMode": "code",
+          "format": "table",
+          "rawQuery": true,
+          "rawSql": "SELECT \r\n  account_country,\r\n  SUM(spend_eur) as \"Total Spend (EUR)\",\r\n  ROUND((SUM(spend_eur) / (SELECT SUM(spend_eur) FROM marketing.daily_spend_summary WHERE $__timeFilter(report_date))) * 100, 1) as \"% of Total Budget\",\r\n  SUM(campaign_count) as \"Campaign Count\",\r\n  ROUND(SUM(spend_eur) / SUM(campaign_count), 2) as \"Spend per Campaign\"\r\nFROM marketing.daily_spend_summary \r\nWHERE $__timeFilter(report_date)\r\nGROUP BY account_country\r\nHAVING SUM(spend_eur) > 0\r\nORDER BY \"Total Spend (EUR)\" DESC",
+          "refId": "A",
+          "sql": {
+            "columns": [
+              {
+                "parameters": [],
+                "type": "function"
+              }
+            ],
+            "groupBy": [
+              {
+                "property": {
+                  "type": "string"
+                },
+                "type": "groupBy"
+              }
+            ],
+            "limit": 50
+          }
+        }
+      ],
+      "title": "Market Analysis Overview",
+      "type": "table"
+    }
+  ],
+  "preload": false,
+  "refresh": "30s",
+  "schemaVersion": 41,
+  "tags": [
+    "linux"
+  ],
+  "templating": {
+    "list": [
+      {
+        "current": {
+          "text": "marketing-postgres",
+          "value": "P25C20FF98B376445"
+        },
+        "includeAll": false,
+        "label": "Datasource",
+        "name": "datasource",
+        "options": [],
+        "query": "grafana-postgresql-datasource",
+        "refresh": 1,
+        "regex": "/^[^-]*(-[^-]*){0,1}$/",
+        "type": "datasource"
+      },
+      {
+        "current": {
+          "text": "node",
+          "value": "node"
+        },
+        "datasource": {
+          "type": "prometheus",
+          "uid": "${datasource}"
+        },
+        "definition": "",
+        "hide": 2,
+        "includeAll": false,
+        "label": "Job",
+        "name": "job",
+        "options": [],
+        "query": {
+          "query": "label_values(node_uname_info, job)",
+          "refId": "Prometheus-job-Variable-Query"
+        },
+        "refresh": 1,
+        "regex": "",
+        "sort": 1,
+        "type": "query"
+      },
+      {
+        "current": {
+          "text": "campaignflow-node-exporter:9100",
+          "value": "campaignflow-node-exporter:9100"
+        },
+        "datasource": {
+          "type": "prometheus",
+          "uid": "${datasource}"
+        },
+        "definition": "label_values(node_uname_info{job=\"$job\"}, instance)",
+        "hide": 2,
+        "includeAll": false,
+        "label": "Host",
+        "name": "node",
+        "options": [],
+        "query": {
+          "query": "label_values(node_uname_info{job=\"$job\"}, instance)",
+          "refId": "Prometheus-node-Variable-Query"
+        },
+        "refresh": 1,
+        "regex": "",
+        "sort": 1,
+        "type": "query"
+      },
+      {
+        "current": {
+          "text": "[a-z]+|nvme[0-9]+n[0-9]+|mmcblk[0-9]+",
+          "value": "[a-z]+|nvme[0-9]+n[0-9]+|mmcblk[0-9]+"
+        },
+        "hide": 2,
+        "includeAll": false,
+        "name": "diskdevices",
+        "options": [
+          {
+            "selected": true,
+            "text": "[a-z]+|nvme[0-9]+n[0-9]+|mmcblk[0-9]+",
+            "value": "[a-z]+|nvme[0-9]+n[0-9]+|mmcblk[0-9]+"
+          }
+        ],
+        "query": "[a-z]+|nvme[0-9]+n[0-9]+|mmcblk[0-9]+",
+        "type": "custom"
+      }
+    ]
+  },
+  "time": {
+    "from": "now-1y",
+    "to": "now-6M"
+  },
+  "timepicker": {},
+  "timezone": "browser",
+  "title": "Marketing Analytics Dashboard",
+  "uid": "main_unique",
+  "version": 1
+}
